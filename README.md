@@ -15,14 +15,13 @@ CS student, exploring backend and systems — I've spent time building at a star
 
 🧠 Currently exploring
 
-TypeScript Node.js PostgreSQL Redis System Design Distributed Systems, interested in learning Go for backend 
+TypeScript | Node.js | PostgreSQL | Redis | System Design |  Distributed Systems, interested in learning Go for backend and exploring cloud infra ☁️
 
 📌 Pinned
 
 Check out my pinned repos below — SnapTrace is the one I'm most proud of, and the README in there breaks down the architecture decisions in more depth.
 
 
-Let's connect 🔗:
-LinkedIn : www.linkedin.com/in/roheena-sadiq
+Let's connect 🔗: www.linkedin.com/in/roheena-sadiq
 
 I'd love to hear from anyone who feels the same way about diving into how things really work.
